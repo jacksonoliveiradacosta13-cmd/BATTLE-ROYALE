@@ -10,10 +10,10 @@ jobs:
       - name: Montar projeto
         run: |
           mkdir -p app/src/main/java/com/battleroyale2d app/src/main/assets app/src/main/res/drawable
-          mv AndroidManifest.xml app/src/main/
-          mv MainActivity.java app/src/main/java/com/battleroyale2d/
-          mv index.html app/src/main/assets/
-          mv ic_launcher.xml app/src/main/res/drawable/
+          mv AndroidManifest*.xml app/src/main/AndroidManifest.xml
+          mv MainActivity*.java app/src/main/java/com/battleroyale2d/MainActivity.java
+          mv index*.html app/src/main/assets/index.html
+          mv ic_launcher*.xml app/src/main/res/drawable/ic_launcher.xml
           cat > settings.gradle <<'EOT'
           pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
           dependencyResolutionManagement { repositories { google(); mavenCentral() } }
